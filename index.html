@@ -1,0 +1,47 @@
+index.html
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Zahro Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding-top: 50px;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #00c853;
+      color: white;
+      cursor: pointer;
+    }
+    #score {
+      font-size: 30px;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎮 Zahro Game</h1>
+  <p>Tugmani bos va ochko yig‘!</p>
+
+  <div id="score">0</div>
+  <button onclick="add()">BOS!</button>
+
+  <script>
+    let score = 0;
+    function add() {
+      score++;
+      document.getElementById("score").innerText = score;
+    }
+  </script>
+
+</body>
+</html>
